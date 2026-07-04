@@ -1,0 +1,18 @@
+<?php
+// config.php.example
+// Template for local database credentials.
+//
+// Setup:
+// 1. Copy this file and rename the copy to "config.php"
+// 2. Fill in your actual local phpMyAdmin/MySQL credentials below
+// 3. Never commit the real "config.php" -- only this .example file should
+//    go into version control (config.php is already listed in .gitignore)
+
+return [
+    'db_host'    => 'localhost',   // phpMyAdmin/XAMPP default
+    'db_port'    => '3306',        // phpMyAdmin/XAMPP default
+    'db_name'    => 'even_tracker',
+    'db_user'    => 'root',        // phpMyAdmin/XAMPP default
+    'db_pass'    => '',            // phpMyAdmin/XAMPP default is empty
+    'db_charset' => 'utf8mb4',
+];
